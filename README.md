@@ -94,8 +94,7 @@ Pull requests are welcome! For major changes, open an issue first to discuss wha
 
 ## 👨‍💼 Author
 
-Made with ❤️ by **Abhigyan Srivastava** and **Abhinav Srivastava**\
-• [LinkedIn - Abhigyan ](www.linkedin.com/in/abhigyan-srivastava-19609827b)  • [LinkedIn - Abhinav ](https://www.linkedin.com/in/abhinav-srivastava-520438298)
+Made with ❤️ by **Anish Kumar Jugnu** and **Abhinav Srivastava**\
 
 ---
 
